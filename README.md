@@ -22,6 +22,8 @@ Configuration is grouped by what consumes it:
     reasoning effort, context remaining, weekly rate limit, token count
   - `settings.json` — theme and status line, copied into place on a new machine
     rather than symlinked (see below)
+- `agents/skills/` → skills linked into both Claude Code and Codex: `artifact-relay`
+  (hand claude.ai artifact pages between Codex and Claude)
 - `agents/codex/config.toml` → Codex preferences, tracked as a reference copy rather
   than symlinked (see below)
 - `.github/workflows/gitleaks.yml` → scans pushes and pull requests for committed secrets

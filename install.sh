@@ -96,4 +96,11 @@ for s in "$REPO"/agents/claude/skills/*/; do
   link "${s%/}" "$HOME/.claude/skills/$(basename "$s")"
 done
 
+# Skills shared by Claude Code and Codex.
+mkdir -p "$HOME/.codex/skills"
+for s in "$REPO"/agents/skills/*/; do
+  link "${s%/}" "$HOME/.claude/skills/$(basename "$s")"
+  link "${s%/}" "$HOME/.codex/skills/$(basename "$s")"
+done
+
 echo "Done."
